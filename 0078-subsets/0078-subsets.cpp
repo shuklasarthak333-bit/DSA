@@ -2,8 +2,7 @@ class Solution {
 public:
     vector<vector<int>> subsets(vector<int>& nums) {
         vector<vector<int>> ans;
-        ans.push_back(nums);
-        for(int i=0;i<pow(2,nums.size())-1;i++){
+        for(int i=0;i<pow(2,nums.size());i++){
             vector<int> temp;
             for(int j=0;j<nums.size();j++){
                 if(i & (1<<j)){
